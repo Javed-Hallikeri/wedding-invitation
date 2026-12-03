@@ -1,0 +1,14 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root{--bg:250 245 235;--surface:255 252 246;--ink:52 40 34;--muted:112 98 88;--gold:150 112 48;--rose:176 96 100;
+--f-display:'Cormorant Garamond',Georgia,serif;--f-script:'Pinyon Script',cursive;--f-body:'Lora',Georgia,serif}
+.dark{--bg:24 20 22;--surface:38 32 34;--ink:244 236 222;--muted:190 176 160;--gold:214 178 104;--rose:226 150 152}
+html{scroll-behavior:smooth}
+body{background:rgb(var(--bg));color:rgb(var(--ink));font-family:var(--f-body);line-height:1.75}
+:focus-visible{outline:2px solid rgb(var(--gold));outline-offset:3px}
+.glass{background:rgb(var(--surface)/.7);backdrop-filter:blur(14px);border:1px solid rgb(var(--gold)/.35)}
+.gold-text{background:linear-gradient(100deg,rgb(var(--gold)),#e9d29a 45%,rgb(var(--gold)));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.5rem;border:1px solid rgb(var(--gold));color:rgb(var(--ink));border-radius:999px;transition:background .3s,color .3s}
+.btn:hover{background:rgb(var(--gold));color:rgb(var(--bg))}
+@keyframes drift{0%{transform:translateY(105vh) translateX(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-10vh) translateX(40px);opacity:0}}
+.petal{position:fixed;top:0;left:0;border-radius:60% 0 60% 0;background:rgb(var(--gold)/.5);animation:drift linear infinite;pointer-events:none;z-index:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.petal{display:none}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
