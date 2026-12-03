@@ -25,7 +25,7 @@ export const wedding: WeddingConfig = {
     { date: "January 2026", title: "We told everyone", text: "Two families, one very loud dinner, and a date to remember." },
   ],
   gallery: ["sample", "cld-sample", "cld-sample-2", "cld-sample-3", "cld-sample-4", "cld-sample-5"].map((id, i) => ({ id, alt: `Wedding photograph ${i + 1}` })),
-  music: { src: "/audio/music.mp3", title: "Our song" },
+  music: { src: "/{images,audio}/audio.mp3", title: "Indian Wedding Music" },
   // Sample values only. Shown only when NEXT_PUBLIC_SHOW_GIFT=true.
   gift: { enabled: process.env.NEXT_PUBLIC_SHOW_GIFT === "true", holder: "Aanya Kulkarni", bank: "Sample Bank", account: "000011112222", qrImage: undefined },
   social: [{ label: "Instagram", url: "https://instagram.com/" }],
