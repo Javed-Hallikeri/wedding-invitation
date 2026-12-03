@@ -7,8 +7,8 @@ export const wedding: WeddingConfig = {
   timezone: "Asia/Kolkata",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   cloudName: process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME ?? "demo",
-  heroImage: "cld-sample-4",
-  ogImage: "cld-sample-4",
+  heroImage: "https://picsum.photos/seed/wedding1/1200/630",
+  ogImage: "https://picsum.photos/seed/wedding1/1200/630",
   events: [
     { id: "ceremony", title: "Wedding Ceremony", start: "2027-02-14T11:00:00+05:30", end: "2027-02-14T13:30:00+05:30",
       venue: "Rosewood Garden Pavilion", address: "12 Lakeview Road, Bandra West, Mumbai 400050",
@@ -24,7 +24,14 @@ export const wedding: WeddingConfig = {
     { date: "December 2025", title: "The engagement", text: "On the same café table, with the same napkin framed beside it." },
     { date: "January 2026", title: "We told everyone", text: "Two families, one very loud dinner, and a date to remember." },
   ],
-  gallery: ["sample", "cld-sample", "cld-sample-2", "cld-sample-3", "cld-sample-4", "cld-sample-5"].map((id, i) => ({ id, alt: `Wedding photograph ${i + 1}` })),
+  gallery: [
+    { id: "https://picsum.photos/seed/wedding1/600/600", alt: "Wedding photograph 1" },
+    { id: "https://picsum.photos/seed/wedding2/600/600", alt: "Wedding photograph 2" },
+    { id: "https://picsum.photos/seed/wedding3/600/600", alt: "Wedding photograph 3" },
+    { id: "https://picsum.photos/seed/wedding4/600/600", alt: "Wedding photograph 4" },
+    { id: "https://picsum.photos/seed/wedding5/600/600", alt: "Wedding photograph 5" },
+    { id: "https://picsum.photos/seed/wedding6/600/600", alt: "Wedding photograph 6" },
+  ],
   music: { src: "/{images,audio}/audio.mp3", title: "Indian Wedding Music" },
   // Sample values only. Shown only when NEXT_PUBLIC_SHOW_GIFT=true.
   gift: { enabled: process.env.NEXT_PUBLIC_SHOW_GIFT === "true", holder: "Aanya Kulkarni", bank: "Sample Bank", account: "000011112222", qrImage: undefined },
