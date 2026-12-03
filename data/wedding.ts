@@ -8,7 +8,7 @@ export const wedding: WeddingConfig = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   cloudName: process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME ?? "demo",
   heroImage: "https://picsum.photos/seed/wedding1/1200/630",
-  ogImage: "https://picsum.photos/seed/wedding1/1200/630",
+  ogImage: "/{images,audio}/images.jpg",
   events: [
     { id: "ceremony", title: "Wedding Ceremony", start: "2027-02-14T11:00:00+05:30", end: "2027-02-14T13:30:00+05:30",
       venue: "Rosewood Garden Pavilion", address: "12 Lakeview Road, Bandra West, Mumbai 400050",
